@@ -1,0 +1,11 @@
+{
+  "id": "planning-risk-advisor",
+  "name": "DelightFault",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "基于历史错误记录的规划风险检测插件，帮助您避免重复犯错",
+  "author": "Your Name",
+  "authorUrl": "https://github.com/yourusername",
+  "isDesktopOnly": false
+}
+
